@@ -35,18 +35,18 @@ enforces judgment calls most bots skip. Product home:
 
 ## The three refusals
 
-1. **It won't invent experience.** The cover letter is honesty-scanned;
-   any skill or year count your profile can't back up blocks the
-   application. Qualification scoring warns or blocks on real gaps.
+1. **It won't invent experience.** In a governed application, the cover letter is
+   honesty-scanned; any skill or year count your profile can't back up
+   blocks that application. Qualification scoring warns or blocks on real gaps.
 2. **It won't burn your accounts.** Veto uses public or official APIs
    only — no scraping, no logged-in sessions — identifies itself with an
    honest `veto/<version>` User-Agent, and obeys robots.txt fail-closed
    ([capability report](docs/capability-report.md) §2, §3, §8, §9 item 2). A
    hard daily cap of 5 applications and a polite delay between requests.
    No bulk blasts, ever.
-3. **It won't go rogue.** A constitutional veto screen reviews every
-   planned application; every allow/block decision lands in an audit
-   ledger. Nothing is ever submitted without your explicit confirmation.
+3. **It won't go rogue.** With the governance framework installed, a
+   constitutional veto screen reviews every planned application and
+   allow/block decisions are written to an audit ledger. Nothing is ever submitted without your explicit confirmation.
 
 The full policy: [`docs/compliance.md`](docs/compliance.md).
 
