@@ -286,14 +286,14 @@ const NO_CARDS = [
     icon: 'x',
     tone: 'red',
     title: 'Veto gates',
-    body: 'Every confirmed application passes a constitutional veto screen first. A trip blocks it outright, and only a human can clear a veto.',
+    body: 'With governance enabled, every confirmed application passes a constitutional veto screen first. A trip blocks it, and only a human can clear a veto.',
   },
   {
     slug: 'honesty-check',
     icon: 'shield',
     tone: 'red',
     title: 'Honesty check',
-    body: 'Cover letters are scanned for skills and years your profile can\u2019t back up. Invented experience blocks the application on the spot.',
+    body: 'Cover letters are scanned for skills and years your profile can\u2019t back up. In a governed application, invented experience blocks that application.',
   },
   {
     slug: 'qualification-scoring',
@@ -307,7 +307,7 @@ const NO_CARDS = [
     icon: 'ledger',
     tone: '',
     title: 'Verdict ledger',
-    body: 'Every pass and every block lands in an auditable ledger. Ask why anything happened and get an answer.',
+    body: 'With governance enabled, passes and blocks are written to an auditable ledger. Ask why anything happened and get an answer.',
   },
 ];
 
@@ -1070,8 +1070,7 @@ function HomePage({ routeHash }: { routeHash: string }) {
             </Heading>
             <p className="section-sub">
               Every other apply-bot is optimized for volume. Veto is optimized
-              for not putting you at risk. The refusals are mechanical, not vibes.
-              They are enforced by a governance framework with an audit trail.
+              for not putting you at risk. When the governance framework is installed, the refusals are mechanical, not vibes — enforced by checks with an audit trail.
             </p>
             <div className="grid gov-grid">
               {NO_CARDS.map((c) => (
